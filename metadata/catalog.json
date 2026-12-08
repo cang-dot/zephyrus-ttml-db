@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": "2026.10.26.1",
+  "libraryVersion": "2026.12.09.1",
   "entries": [
     {
       "id": "3339553801",
@@ -361,6 +361,25 @@
         "lyricsText": "not-licensed",
         "timingAndMetadata": "CC-BY-SA-4.0",
         "attribution": "沐苍1024"
+      },
+      "issues": []
+    },
+    {
+      "id": "2729445761",
+      "title": "风雪山神庙",
+      "artists": [
+        "厨子和戏子"
+      ],
+      "album": "呼！",
+      "source": "raw-lyrics/2729445761.ttml",
+      "status": "published",
+      "platformIds": {
+        "netease": "2729445761"
+      },
+      "rights": {
+        "lyricsText": "not-licensed",
+        "timingAndMetadata": "CC-BY-SA-4.0",
+        "attribution": "沐苍Zephyrus"
       },
       "issues": []
     }
